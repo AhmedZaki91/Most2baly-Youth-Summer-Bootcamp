@@ -1,27 +1,18 @@
-MIT License
+# License and Copyright Notice
 
-Copyright (c) 2026 AhmedZaki91
+Unless a file states otherwise, the materials in this repository are shared for viewing and educational reference only. No blanket open-source license is granted to the repository as a whole.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of the original materials in this repository that are owned by the copyright
-holder and are covered by this license (the "Materials"), to deal in the
-Materials without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Materials, and to permit persons to whom the Materials are
-furnished to do so, subject to the following conditions:
+## Ownership and permissions
 
-The above copyright notice and this permission notice shall be included in
-all copies or substantial portions of the Materials.
+- Original materials are owned by their respective authors.
+- Team deliverables may contain contributions from multiple participants. Their inclusion here does not transfer ownership to the repository maintainer.
+- Bootcamp-provided materials, third-party works, templates, images, and other externally created content remain subject to their original owners' rights and applicable terms.
+- Do not copy, modify, redistribute, or commercially use material unless you have permission or a separate license clearly allows it.
 
-THE MATERIALS ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
-OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
-FROM, OUT OF OR IN CONNECTION WITH THE MATERIALS OR THE USE OR OTHER
-DEALINGS IN THE MATERIALS.
+## Contributions
 
-This license applies only to original materials owned by AhmedZaki91. It does
-not grant rights to third-party materials, bootcamp-provided content, or work
-owned by other contributors. Such materials remain subject to their own
-licenses, permissions, and rights.
+A contributor retains ownership of their contribution. Before a contribution is merged, the contributor and repository maintainer should agree in writing on the permissions needed to display and maintain that contribution in this repository. A contribution is not automatically released under an MIT or other open-source license.
+
+## Questions
+
+For permission questions about a specific file, contact the repository maintainer and identify the file and intended use.
