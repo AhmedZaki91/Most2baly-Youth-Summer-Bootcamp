@@ -30,7 +30,7 @@ Suggestions, corrections, documentation improvements, and reusable learning reso
 
 ## License
 
-The MIT License in this repository applies only to original materials that are owned by the repository maintainer and are clearly covered by that license. It does not automatically relicense third-party materials, bootcamp materials, or contributions owned by other people. Check individual files for separate notices and permissions.
+There is no blanket open-source license for this repository. Materials remain owned by their respective authors; team deliverables, bootcamp materials, and third-party files are not automatically licensed for reuse. See [LICENSE](LICENSE) before copying or redistributing anything.
 
 ---
 
